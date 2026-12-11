@@ -12,7 +12,7 @@ export const profile = {
   positioning: ["AI/ML Engineer", "Data Scientist", "Deep Learning & NLP Developer", "Python Developer"],
   email: "namyashah0508@gmail.com", // TODO: e.g. "namya@example.com"
   github: "https://github.com/Namyashah",
-  linkedin: "www.linkedin.com/in/namya-shah-225031351", // TODO: e.g. "https://www.linkedin.com/in/<handle>"
+  linkedin: "https://www.linkedin.com/in/namya-shah-225031351/", // TODO: e.g. "https://www.linkedin.com/in/<handle>"
   // resumeUrl: "./resume/Namya_Shah_Resume.pdf", // file: portfolio_frontend/public/resume/
 };
 
