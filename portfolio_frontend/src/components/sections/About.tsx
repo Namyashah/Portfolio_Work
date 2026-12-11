@@ -5,7 +5,7 @@ export default function About() {
   return (
     <Section id="about" title="About me">
       <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-        <Reveal className="space-y-6 text-lg leading-relaxed text-muted">
+        <Reveal className="space-y-6 text-lg leading-relaxed text-text">
           {about.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
           <p className="text-text">{profile.description}</p>
         </Reveal>
