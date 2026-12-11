@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+# NOTE: portfolio_component/frontend/build/ is committed on purpose — Streamlit Cloud serves it.
